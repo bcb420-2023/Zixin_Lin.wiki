@@ -5,4 +5,4 @@
 # Journal
 * [[Account Set up]]
 
-…{{CC-BY}}
+… {{CC-BY}}
