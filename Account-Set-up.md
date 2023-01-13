@@ -11,9 +11,9 @@ Complete account setup and install Docker for this course
 * Start my first Journal
   * Use `[[Journal]]` to link subpages
   * Add copy-right CC licence to Journal
-* Make insights! page
+* Add insights! page to my Wiki page with CC license
 * Downloaded and installed Docker through the [docker website](https://www.docker.com/products/docker-desktop).
-* Create a new Docker image and container from the [bcb420 Dockerfile](https://hub.docker.com/repository/docker/risserlin/bcb420-base-image), 
+* Create a new Docker image and container from the [bcb420 Dockerfile](https://hub.docker.com/repository/docker/risserlin/bcb420-base-image) 
   * `docker pull risserlin/bcb420-base-image`
 
 # Reference
