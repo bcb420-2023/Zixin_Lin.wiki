@@ -2,3 +2,4 @@
 * Zixin Lin
 * CSB specialist & STA minor
 * phoebe.lin@mail.utoronto.ca
+# Journal
