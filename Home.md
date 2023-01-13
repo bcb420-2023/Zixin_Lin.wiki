@@ -5,4 +5,4 @@
 # Journal
 * [[Account Set up]]
 
-… {{CC-BY}}
+Shield: [![CC BY 4.0][cc-by-shield]][cc-by]
