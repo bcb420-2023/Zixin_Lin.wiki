@@ -15,7 +15,7 @@ Complete account setup and install Docker for this course
 * Downloaded and installed Docker through the [docker website](https://www.docker.com/products/docker-desktop)
 * Create a new Docker image and container from the [bcb420 Dockerfile](https://hub.docker.com/repository/docker/risserlin/bcb420-base-image) 
   * `docker pull risserlin/bcb420-base-image`
-  * Run Docker in course folder, create image
+  * Run Docker in course folder, create image <br>
 `cd /Users/wengjiaming/Documents/BCB420
 docker run -e PASSWORD=changeit --rm \
   -v "$(pwd)":/home/rstudio/projects -p 8787:8787 \
