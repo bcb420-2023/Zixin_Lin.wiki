@@ -1,9 +1,9 @@
-# Objective
+##  Objective
 Complete account setup and install Docker for this course
-# Duration
+## Duration
 **Time estimate**: 1h； **taken**: 4h <br>
 **Date Started**: 2023-01-13; **completed**: 2023-01-13
-# Procedure
+## Procedure
 * Set up my Student Wiki Page 
   * Submit an issue in the [Student Wiki repo](https://github.com/bcb420-2023/Student_Wiki/issues) with my github name 
   * Invitation Received
@@ -21,14 +21,14 @@ docker run -e PASSWORD=changeit --rm \
   -v "$(pwd)":/home/rstudio/projects -p 8787:8787 \
   risserlin/bcb420-base-image:winter2023`
 
-# Results
+## Results
 * Successfully set up the account for repositories and student wiki and started my first journal
 * Installed Docker, add new Docker image and container
 
-# Conclusion and Outlook 
+## Conclusion and Outlook 
 * I finished setting up the basic components needed for this course.
 
-# Reference
+## Reference
 Steipe, B., & Isserlin, R. (2022). Unit 1 Bioinfo Prep https://bcb420-2023.github.io/General_course_prep/
 
 
