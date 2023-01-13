@@ -9,7 +9,7 @@ Complete account setup and install Docker for this course
   * Invitation Received
   * Set up my Student Wiki Page in the repo
 * Start my first Journal
-  * Use [[Journal]] to link subpages
+  * Use `[[Journal]]` to link subpages
   * Add copy-right CC licence to Journal
 * Make In
 
