@@ -4,3 +4,5 @@
 * phoebe.lin@mail.utoronto.ca
 # Journal
 * Account Set up
+
+{{CC-BY}}
