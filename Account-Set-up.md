@@ -1,7 +1,7 @@
 # Objective
 Complete account setup and install Docker for this course
 # Duration
-; Time Estimated: 1h
+;Time Estimated: 1h
 Time Taken: 4h
 Sart Date: 2023-01-13
 End Date: 2023-01-13
