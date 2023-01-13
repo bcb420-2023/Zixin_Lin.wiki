@@ -3,7 +3,7 @@
 * CSB specialist & STA minor
 * phoebe.lin@mail.utoronto.ca
 # Journal
-* [[Account Set up]]
+1. [[Account Set up]]
 
 [![CC BY-SA 4.0][cc-by-sa-shield]][cc-by-sa]
 
