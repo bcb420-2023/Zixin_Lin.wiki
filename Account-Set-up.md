@@ -12,9 +12,14 @@ Complete account setup and install Docker for this course
   * Use `[[Journal]]` to link subpages
   * Add copy-right CC licence to Journal
 * Add insights! page to my Wiki page with CC license
-* Downloaded and installed Docker through the [docker website](https://www.docker.com/products/docker-desktop).
+* Downloaded and installed Docker through the [docker website](https://www.docker.com/products/docker-desktop)
 * Create a new Docker image and container from the [bcb420 Dockerfile](https://hub.docker.com/repository/docker/risserlin/bcb420-base-image) 
   * `docker pull risserlin/bcb420-base-image`
+  * Run Docker in course folder, create image
+`cd /Users/wengjiaming/Documents/BCB420
+docker run -e PASSWORD=changeit --rm \
+  -v "$(pwd)":/home/rstudio/projects -p 8787:8787 \
+  risserlin/bcb420-base-image:winter2023`
 
 # Reference
 Steipe, B., & Isserlin, R. (2022). Unit 1 Bioinfo Prep https://bcb420-2023.github.io/General_course_prep/
