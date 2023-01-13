@@ -1,8 +1,8 @@
 # Objective
 Complete account setup and install Docker for this course
 # Duration
-**Time estimate**: 1h； taken: 4h
-Date Started: 2023-01-13; completed: 2023-01-13
+**Time estimate**: 1h； **taken**: 4h <br>
+**Date Started**: 2023-01-13; **completed**: 2023-01-13
 # Procedure
 * Set up my Student Wiki Page 
   * Submit an issue in the [Student Wiki repo](https://github.com/bcb420-2023/Student_Wiki/issues) with my github name 
