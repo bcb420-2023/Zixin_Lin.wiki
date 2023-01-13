@@ -12,5 +12,7 @@ End Date: 2023-01-13
   * Set up my Student Wiki Page in the repo
 * Start my first Journal
 
-* Reference
+# Reference
 Steipe, B., & Isserlin, R. (2022). Unit 1 Bioinfo Prep https://bcb420-2023.github.io/General_course_prep/
+
+
