@@ -1,1 +1,4 @@
-# Welcome to Zixin Lin's wiki!
+# About Me
+* Zixin Lin
+* CSB specialist & STA minor
+* phoebe.lin@mail.utoronto.ca
