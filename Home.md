@@ -1,1 +1,1 @@
-Welcome to Zixin Lin's wiki!
+# Welcome to Zixin Lin's wiki!
