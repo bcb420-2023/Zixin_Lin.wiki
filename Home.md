@@ -3,7 +3,7 @@
 * CSB specialist & STA minor
 * phoebe.lin@mail.utoronto.ca
 # [[Journal]]
-
+# [[insights!]]
 [![CC BY-SA 4.0][cc-by-sa-shield]][cc-by-sa]
 
 [![CC BY-SA 4.0][cc-by-sa-image]][cc-by-sa]
