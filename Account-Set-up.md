@@ -15,5 +15,5 @@ Date Started: 2023-01-13; completed: 2023-01-13
 
 # Reference
 Steipe, B., & Isserlin, R. (2022). Unit 1 Bioinfo Prep https://bcb420-2023.github.io/General_course_prep/
-[{{CC-BY}}]
+{{CC-BY}}
 
