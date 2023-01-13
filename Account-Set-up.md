@@ -27,7 +27,7 @@ docker run -e PASSWORD=changeit --rm \
 
 ## Conclusion and Outlook 
 * I finished setting up the basic components needed for this course.
-* Have problem with the CC license, need to solve it.
+* Have some problems with adding CC license in footnote, need to solve it.
 
 ## Reference
 Steipe, B., & Isserlin, R. (2022). Unit 1 Bioinfo Prep https://bcb420-2023.github.io/General_course_prep/
