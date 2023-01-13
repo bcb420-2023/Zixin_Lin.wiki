@@ -1,7 +1,7 @@
 # Objective
 Complete account setup and install Docker for this course
 # Duration
-Time estimated: 1h； taken: 4h
+''Time estimated'': 1h； taken: 4h
 Date Started: 2023-01-13; completed: 2023-01-13
 # Procedure
 * Set up my Student Wiki Page 
@@ -9,7 +9,7 @@ Date Started: 2023-01-13; completed: 2023-01-13
   * Invitation Received
   * Set up my Student Wiki Page in the repo
 * Start my first Journal
-  * Use [[Journal]] (with <code>) to link subpages
+  * Use [[Journal]] to link subpages
   * Add copy-right CC licence to Journal
 * Make In
 
