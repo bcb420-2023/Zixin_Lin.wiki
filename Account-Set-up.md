@@ -1,7 +1,7 @@
 ##  Objective
 Complete account setup and install Docker for this course
 ## Duration
-**Time estimate**: 1h； **taken**: 4h <br>
+**Time estimate**: 1h; **taken**: 4h <br>
 **Date Started**: 2023-01-13; **completed**: 2023-01-13
 ## Procedure
 * Set up my Student Wiki Page 
