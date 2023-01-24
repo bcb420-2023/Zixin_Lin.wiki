@@ -1,3 +1,6 @@
+
+<img width="799" alt="Screenshot 2023-01-24 at 15 41 06" src="https://user-images.githubusercontent.com/105260932/214406111-6e4e987c-0384-42be-9bf4-486dc684102b.png">
+
 1. Write an R expression that returns all gene names from myIDs that begin with a number
 `myIDs$name[grep(myIDs$name, pattern = “^[0-9]”]`
 
