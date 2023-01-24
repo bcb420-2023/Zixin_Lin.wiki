@@ -1,4 +1,4 @@
-1. [[Account Set up]]
+1. [[Account Set up]] <bar>
 2.1 [[Docker]]
 2.2 [[Mock Quiz]]
 
