@@ -1,7 +1,7 @@
-* Write an R expression that returns all gene names from myIDs that begin with a number
+1. Write an R expression that returns all gene names from myIDs that begin with a number
 myIDs$name[grep(myIDs$name, pattern = “^[0-9]”]
 
-*Write an R expression that returns all gene names from myIDs for which both UniProt ID and RefSeq ID are available.
+2. Write an R expression that returns all gene names from myIDs for which both UniProt ID and RefSeq ID are available.
 Ensure the uID and refID is not NA
 myIDs$name[which(!is.na(myIDs$uID & !is.na(myIDs$refID))]
 
