@@ -1,6 +1,5 @@
 
 <img width="799" alt="Screenshot 2023-01-24 at 15 41 06" src="https://user-images.githubusercontent.com/105260932/214406111-6e4e987c-0384-42be-9bf4-486dc684102b.png">
-
 1. Write an R expression that returns all gene names from myIDs that begin with a number
 `myIDs$name[grep(myIDs$name, pattern = “^[0-9]”]`
 
@@ -13,22 +12,25 @@
 4. Write an R expression that adds a column of expression changes as log-ratio values to myIDs.<br>
 `myIDs$log_ratio <- log2(myIDs$stim/myIDs$ctrl)`
 
+***
+
 5. You type install.packages("stringr") into the RStudio console, since you want to use the str_pad() function. But when you then type str_pad("DIVMTQSPSS", 15), you get the error: Error in str_pad("DIVMTQSPSS", 15) : could not find function "str_pad". What happened, how do you fix this?<br>
 `library(stringr)` OR
 `stringr::str_pad("DIVMTQSPSS", 15)`
 
-***
-
-Given:
+6. Given:
 
 seq <- "mssyfvnsfcgrypngpdyqlhnygdhssvseqfrdsasmhsgrygygyngmdlsvgrsg"
 
-6. What is one way this string representation of a sequence can be split into a vector of single characters?
+What is one way this string representation of a sequence can be split into a vector of single characters?
 
 `unlist(strsplit(seq,split=””))`OR
 `strsplit(seq, “”)[[1]]` OR
 `unlist(strsplit(seq, “”))`
 
+***
+
+<img width="542" alt="Screenshot 2023-01-24 at 15 43 11" src="https://user-images.githubusercontent.com/105260932/214406930-38cc8d3f-f1e4-4805-bd21-0a902360e08d.png">
 7. Write a command that retrieves all distinct species in tf. <br>
 `unique(tf$species)`
 
@@ -37,6 +39,8 @@ seq <- "mssyfvnsfcgrypngpdyqlhnygdhssvseqfrdsasmhsgrygygyngmdlsvgrsg"
 
 9. Write a command to return the number of proteins longer than "Hoxa5".<br>
 `length(which(tf$seqLen > tf$seqLen[which(tf$name == “Hoxa5”)])]`
+
+***
 
 10. Given:
  x <- 6:1
