@@ -1,6 +1,6 @@
 1. [[Account Set up]] <br>
-2.1 [[Docker]]
-2.2 [[Mock Quiz]]
+2.1 [[Docker]] <br>
+2.2 [[Mock Quiz]] <br>
 
 
 [![CC BY-SA 4.0][cc-by-sa-shield]][cc-by-sa]
