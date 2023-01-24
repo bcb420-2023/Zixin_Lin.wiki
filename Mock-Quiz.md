@@ -1,5 +1,6 @@
 
 <img width="799" alt="Screenshot 2023-01-24 at 15 41 06" src="https://user-images.githubusercontent.com/105260932/214406111-6e4e987c-0384-42be-9bf4-486dc684102b.png">
+
 1. Write an R expression that returns all gene names from myIDs that begin with a number
 `myIDs$name[grep(myIDs$name, pattern = “^[0-9]”]`
 
@@ -31,6 +32,7 @@ What is one way this string representation of a sequence can be split into a vec
 ***
 
 <img width="542" alt="Screenshot 2023-01-24 at 15 43 11" src="https://user-images.githubusercontent.com/105260932/214406930-38cc8d3f-f1e4-4805-bd21-0a902360e08d.png">
+
 7. Write a command that retrieves all distinct species in tf. <br>
 `unique(tf$species)`
 
