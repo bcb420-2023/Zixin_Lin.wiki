@@ -1,3 +1,4 @@
+### 0. [[Journal Template]]
 ### 1. [[Account Set up]]
 
 ### 2.1 [[Docker]]
