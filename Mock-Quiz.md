@@ -63,7 +63,7 @@ x <- matrix(c(0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89), ncol = 3, 4)
 ... what is the ouput of: 
 
 x[ , 2] the second column
-## [1] 3 5 8 13
+[1] 3 5 8 13
 
 x[1, 2]
 3
@@ -76,7 +76,7 @@ x[nrow(x), ncol(x)]
 
 x[as.integer(TRUE), TRUE] 
 as.integer(TRUE)=1, the second TRUE means everything in row 1
-## [1] 0 3 21
+[1] 0 3 21
 
 
 Name the different types of identifiers that can be associated with a protein?
