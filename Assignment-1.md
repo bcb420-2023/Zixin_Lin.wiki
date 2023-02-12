@@ -1,6 +1,6 @@
 ##  Objective
 * Select an expression data set that satisfies the criteria below:
- * human cells or tissues
+  * human cells or tissues
 
 * Clean the data and map to HUGO symbols
 * Apply normalization
