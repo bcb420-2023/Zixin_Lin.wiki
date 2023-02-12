@@ -13,7 +13,8 @@
 **Time estimate**: 5h; **taken**: h <br>
 **Date Started**: 2023-02-12; **completed**: 2023-02-
 # Procedure
-### 1. Select expression data set from [GEOMetadb](https://bioconductor.org/packages/release/bioc/html/GEOmetadb.html)
+### Select expression data set from [GEOMetadb](https://bioconductor.org/packages/release/bioc/html/GEOmetadb.html)
+  * Searched GEO datasets using "Homo sapiens"[porgn] AND ("Expression profiling by high throughput sequencing"[Filter] as advanced search parameters as per the requirements of the dataset outlined in the assignment
 
 # Results
 
