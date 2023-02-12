@@ -13,7 +13,7 @@
 **Time estimate**: 5h; **taken**: h <br>
 **Date Started**: 2023-02-12; **completed**: 2023-02-
 ## Procedure
-### Select expression data set from GEOMtadb [link: https://bioconductor.org/packages/release/bioc/html/GEOmetadb.html]
+### Select expression data set from GEOMtadb [Link Text](https://bioconductor.org/packages/release/bioc/html/GEOmetadb.html)
 
 ## Results
 
