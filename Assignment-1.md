@@ -10,9 +10,10 @@
 * Interpret the result and document the procedure
 
 ## Duration
-**Time estimate**: 1h; **taken**: 4h <br>
-**Date Started**: 2023-02-; **completed**: 2023-02-
+**Time estimate**: 5h; **taken**: h <br>
+**Date Started**: 2023-02-12; **completed**: 2023-02-
 ## Procedure
+### Select expression data set from GEOMtadb [link: https://bioconductor.org/packages/release/bioc/html/GEOmetadb.html]
 
 ## Results
 
