@@ -1,6 +1,9 @@
 ##  Objective
 * Select an expression data set that satisfies the criteria below:
   * human cells or tissues
+  * interesting experiment which expression response to the experimental conditions must reflect some biological property.
+  * complete coverage of expression data
+  * high-quality experiment
 
 * Clean the data and map to HUGO symbols
 * Apply normalization
