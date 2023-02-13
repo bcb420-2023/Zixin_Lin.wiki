@@ -14,7 +14,7 @@
 **Date Started**: 2023-02-12; **completed**: 2023-02-
 # Procedure
 ### Select expression data set from [GEOMetadb](https://bioconductor.org/packages/release/bioc/html/GEOmetadb.html)
-  * Searched GEO datasets using "Homo sapiens"[porgn] AND "Expression profiling by high throughput sequencing"[All Fields] AND ("attribute name tissue"[Filter] AND ("2013/01/01"[PDAT] : "2023/12/31"[PDAT])) as advanced search parameters as per the requirements of the dataset outlined in the assignment
+  * Searched GEO datasets using `"Homo sapiens"[porgn] AND "Expression profiling by high throughput sequencing"[All Fields] AND ("attribute name tissue"[Filter] AND ("2018/01/31"[PDAT] : "2023/1/31"[PDAT]))` as advanced search parameters as per the requirements of the dataset outlined in the assignment
 
 # Results
 
