@@ -14,8 +14,8 @@
 **Date Started**: 2023-02-12; **completed**: 2023-02-
 # Procedure
 ### Select expression data set from [GEOMetadb](https://bioconductor.org/packages/release/bioc/html/GEOmetadb.html)
-  * Searched GEO datasets using `"Homo sapiens"[porgn] AND "Expression profiling by high throughput sequencing"[All Fields] AND ("attribute name tissue"[Filter] AND ("2018/01/31"[PDAT] : "2023/1/31"[PDAT]))` as advanced search parameters as per the requirements of the dataset outlined in the assignment
-
+  * Searched GEO Datasets using `"Homo sapiens"[porgn] AND "Expression profiling by high throughput sequencing"[All Fields] AND ("attribute name tissue"[Filter] AND ("2018/01/31"[PDAT] : "2023/1/31"[PDAT]))` as advanced search parameters for requirements of the dataset outlined in the assignment.
+  * Chose [GSE102537](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE102537) (Ageing-associated changes in transcription and splicing efficiency influence metazoan longevity) as my dataset of interest
 # Results
 
 
