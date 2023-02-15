@@ -10,23 +10,26 @@
 * Interpret the result and document the procedure
 
 # Duration
-**Time estimate**: 5h; **taken**: h <br>
-**Date Started**: 2023-02-12; **completed**: 2023-02-
+**Time estimate**: 10h; **taken**: 20h <br>
+**Date Started**: 2023-02-12; **completed**: 2023-02-14
 # Procedure
 ### Select expression data set from [GEOMetadb](https://bioconductor.org/packages/release/bioc/html/GEOmetadb.html)
   * Searched GEO Datasets using `"Homo sapiens"[porgn] AND "Expression profiling by high throughput sequencing"[All Fields] AND ("attribute name tissue"[Filter] AND ("2018/01/31"[PDAT] : "2023/1/31"[PDAT]))` as advanced search parameters for requirements of the dataset outlined in the assignment.
-  * Chose [GSE102537](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE102537) (Ageing-associated changes in transcription and splicing efficiency influence metazoan longevity) as my dataset of interest
+  * Chose [GSE221786](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE221786) (Differentially Expressed Genes in Males and Females with Ankylosing Spondylitis (AS): Discrete Effectors in IL-17-producing Cells of Patients with AS.) as my dataset of interest
 
 ### Clean the data and map to HUGO symbols
-  * 
-# Results
-
-
+  * Filter out low count genes
+  * Delete duplicated genes
+  * Define groups
+### Apply normalization
+  * Use TMM method
+  * Compare pre-normalization and post-normalization box plots and density plots
+### Interpret and document
 # Conclusion and Outlook 
-
+* Finally finished A1
 
 # Reference
-Steipe, B., & Isserlin, R. (2022). Unit 1 Bioinfo Prep https://bcb420-2023.github.io/General_course_prep/
+Isserlin, R. (2023). Lecture 4 Data Exploration and Normalization
 
 
 [![CC BY-SA 4.0][cc-by-sa-shield]][cc-by-sa]
