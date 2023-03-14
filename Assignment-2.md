@@ -22,7 +22,7 @@ MA Plot / Volcano plot.<br>
 Highlight genes of interest.<br>
 ** STEP 5: Visualize top hits<br>
 heatmap<br>
-Conditions cluster together? Explain why or why not.
+Conditions cluster together? Explain why or why not.<br>
 ### PART 2: Thresholded over-representation analysis<br>
 * GENERAL TASK: Run enrichment analysis with up- and down-regulated gene sets.<br>
 Which method?
@@ -30,6 +30,8 @@ What annotation data and why? Which version?<br>
 How many genesets were returned?<br>
 Run up and down separately vs. whole list
 
+## Conclusion and Outlook
+Finished A2
 
 [![CC BY-SA 4.0][cc-by-sa-shield]][cc-by-sa]
 
