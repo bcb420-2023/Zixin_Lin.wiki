@@ -5,29 +5,29 @@
 **Time estimate**: 10h; **taken**: 20h <br>
 **Date Started**: 2023-03-13; **completed**: 2023-02-14
 # Procedure
-* GENERAL TASK
+* GENERAL TASK <br>
 Conduct differential expression analysis with your normalized expression set from Assignment #1.
-** STEP 1: Define model
-To be used to calculate differential expression (MDS plot from A1)
+** STEP 1: Define model<br>
+To be used to calculate differential expression (MDS plot from A1)<br>
 Model of "cell_type" worked best for my dataset.
-** STEP 2: Calculate p-val
+** STEP 2: Calculate p-val<br>
 How many genes were differentially expressed? 1883 up, 5473 down
-What thresholds and why? logFC > 0, PValue < 0.05
-** STEP 3: Multiple hypothesis testing
+What thresholds and why? logFC > 0, PValue < 0.05<br>
+** STEP 3: Multiple hypothesis testing<br>
 Correct p-val with a multiple hypothesis correction method.
-Which method and Why?
-How many genes passed correction?
-** STEP 4: Show # of differentially expressed genes
-MA Plot / Volcano plot.
-Highlight genes of interest.
-** STEP 5: Visualize top hits
-heatmap
+Which method and Why?<br>
+How many genes passed correction?<br>
+** STEP 4: Show # of differentially expressed genes<br>
+MA Plot / Volcano plot.<br>
+Highlight genes of interest.<br>
+** STEP 5: Visualize top hits<br>
+heatmap<br>
 Conditions cluster together? Explain why or why not.
-### PART 2: Thresholded over-representation analysis
-* GENERAL TASK: Run enrichment analysis with up- and down-regulated gene sets.
+### PART 2: Thresholded over-representation analysis<br>
+* GENERAL TASK: Run enrichment analysis with up- and down-regulated gene sets.<br>
 Which method?
-What annotation data and why? Which version?
-How many genesets were returned?
+What annotation data and why? Which version?<br>
+How many genesets were returned?<br>
 Run up and down separately vs. whole list
 
 
