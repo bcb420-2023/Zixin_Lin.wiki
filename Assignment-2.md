@@ -7,13 +7,13 @@
 # Procedure
 * GENERAL TASK <br>
 Conduct differential expression analysis with your normalized expression set from Assignment #1.<br>
-** STEP 1: Define model<br>
+* * STEP 1: Define model<br>
 To be used to calculate differential expression (MDS plot from A1)<br>
 Model of "cell_type" worked best for my dataset.<br>
-** STEP 2: Calculate p-val<br>
+* * STEP 2: Calculate p-val<br>
 How many genes were differentially expressed? 1883 up, 5473 down
 What thresholds and why? logFC > 0, PValue < 0.05<br>
-** STEP 3: Multiple hypothesis testing<br>
+* * STEP 3: Multiple hypothesis testing<br>
 Correct p-val with a multiple hypothesis correction method.
 Which method and Why?<br>
 How many genes passed correction?<br>
