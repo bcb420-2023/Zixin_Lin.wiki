@@ -17,10 +17,10 @@ What thresholds and why? logFC > 0, PValue < 0.05<br>
 Correct p-val with a multiple hypothesis correction method.
 Which method and Why?<br>
 How many genes passed correction?<br>
-** STEP 4: Show # of differentially expressed genes<br>
+* * STEP 4: Show # of differentially expressed genes<br>
 MA Plot / Volcano plot.<br>
 Highlight genes of interest.<br>
-** STEP 5: Visualize top hits<br>
+* * STEP 5: Visualize top hits<br>
 heatmap<br>
 Conditions cluster together? Explain why or why not.<br>
 ### PART 2: Thresholded over-representation analysis<br>
