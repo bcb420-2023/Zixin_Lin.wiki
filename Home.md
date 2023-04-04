@@ -5,6 +5,7 @@ Email: phoebe.lin@mail.utoronto.ca
 [[Assignment 1]] <br>
 [[Homework Assignment 1]] <br>
 [[Assignment 2]]<br>
+[[Assignment 3]]<br>
 ## [[insights!]]
 [![CC BY-SA 4.0][cc-by-sa-shield]][cc-by-sa]
 
