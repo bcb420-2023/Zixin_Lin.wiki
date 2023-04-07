@@ -25,10 +25,10 @@
   * Use TMM method
   * Compare pre-normalization and post-normalization box plots and density plots
 ### Interpret and document
-# Conclusion and Outlook 
+## Conclusion and Outlook 
 * Finally finished A1
 
-# Reference
+## Reference
 Isserlin, R. (2023). Lecture 4 Data Exploration and Normalization
 
 
