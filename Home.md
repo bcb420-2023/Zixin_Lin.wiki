@@ -3,6 +3,7 @@ Hi, my name is Zixin Lin. I'm doing a CSB specialist & STA minor <br>
 Email: phoebe.lin@mail.utoronto.ca
 ## [[Journal]]
 * [[Account Set Up]] <br>
+* [[Plagiarism]] <br>
 * [[Assignment 1]] <br>
 * [[Homework Assignment 1]] <br>
 * [[Assignment 2]]<br>
