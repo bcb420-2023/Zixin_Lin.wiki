@@ -13,7 +13,6 @@ Email: phoebe.lin@mail.utoronto.ca
 9. [[Homework Assignment - GSEA]]<br>
 10. [[Assignment 3: Data set Pathway and Network Analysis]]<br>
 
-## [[insights!]]
 [![CC BY-SA 4.0][cc-by-sa-shield]][cc-by-sa]
 
 [![CC BY-SA 4.0][cc-by-sa-image]][cc-by-sa]
