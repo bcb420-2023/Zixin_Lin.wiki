@@ -8,6 +8,7 @@ Email: phoebe.lin@mail.utoronto.ca
 * [[Homework Assignment 1 - Docker]] <br>
 * [[Assignment 2]]<br>
 * [[Homework Assignment 2 - Annotation Sources]] <br>
+* [[Homework Assignment 3 - G:Profiler]] <br>
 * [[Assignment 3]]<br>
 ## [[insights!]]
 [![CC BY-SA 4.0][cc-by-sa-shield]][cc-by-sa]
