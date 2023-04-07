@@ -1,5 +1,5 @@
 ##  Objective
-Use this list of genes:[genelist.txt](https://github.com/bcb420-2020/Student_Wiki/blob/master/genelist.txt) as your query set and run a [g:profile](https://biit.cs.ut.ee/gprofiler/gost) enrichment analysis with the following parameters:<br>
+Use this list of genes: [genelist.txt](https://github.com/bcb420-2020/Student_Wiki/blob/master/genelist.txt) as your query set and run a [g:profile](https://biit.cs.ut.ee/gprofiler/gost) enrichment analysis with the following parameters:<br>
 * Data sources : Reactome, Go biologoical process, and Wiki pathways
 * Multiple hypothesis testing - Benjamini hochberg
 ## Duration
