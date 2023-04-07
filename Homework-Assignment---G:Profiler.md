@@ -56,7 +56,8 @@ Based on the top terms returned by the specified data sources, it seems like tha
 
 
 ## Conclusion and Outlook 
-* Finished!
+* Finished Homework Assignment 3!
+* G:Profiler is very interesting and useful.
 
 
 [![CC BY-SA 4.0][cc-by-sa-shield]][cc-by-sa]
