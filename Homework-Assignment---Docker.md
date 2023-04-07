@@ -8,7 +8,7 @@
 **Time estimate**: 2h; **taken**: 2h <br>
 **Date Started**: 2023-01-20; **completed**: 2023-01-20
 ## Procedure
-* Install Docker<br>
+* Install Docker (finished on 2023-01-13)<br>
 * Read [Docker for beginners](https://docker-curriculum.com)
 * `mkdir Users/phoebelin/Desktop/bcb420`
 * `cd Users/phoebelin/Desktop/bcb420`
