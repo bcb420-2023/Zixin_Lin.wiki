@@ -27,7 +27,7 @@ __1. Explain the reasons for using each of the above parameters.__<br>
 * max size = 200, min size = 15 : We set the max to 200 because it will be better for GSEA to normalize as it is not able to normalize extremely large datasets, plus it can run faster. The min is default: 15, to avoid GSEA normalizing extremely small datasets.
 * gene set permutation = 1000: the greater the permuation number, the stabler the estimation. Therefore, I left the permutation as default.<br>
 
-__2. What is the top gene set returned for the Mesenchymal sub type? What is the top gene set returned for the Immunoreactive subtype?__<br>
+__2. What is the top gene set returned for the Mesenchymal sub type?__<br>
 
 HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION%MSIGDB_C2%HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION<br>
 * What is its pvalue, ES, NES and FDR associated with it.<br>
@@ -37,6 +37,8 @@ HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION%MSIGDB_C2%HALLMARK_EPITHELIAL_MESENCH
 * What is the top gene associated with this geneset?<br>
   * The top gene is FBN1<br>
 
+__3. What is the top gene set returned for the Immunoreactive subtype?__<br>
+
 HALLMARK_INTERFERON_ALPHA_RESPONSE%MSIGDB_C2%HALLMARK_INTERFERON_ALPHA_RESPONSE<br>
 * What is its pvalue, ES, NES and FDR associated with it.<br>
   * pvalue = 0.0, ES = -0.86, NES = -2.98 and FDR = 0.0<br>
@@ -45,6 +47,9 @@ HALLMARK_INTERFERON_ALPHA_RESPONSE%MSIGDB_C2%HALLMARK_INTERFERON_ALPHA_RESPONSE<
 * What is the top gene associated with this geneset?<br>
   * The top gene is PROCR<br>
 
+## Conclusion and Outlook
+* GSEA provides a quick and simple, if clunky, interface to perform non-thresholded GSEA.
+* Requires a ranked list of genes and a dataset.
 
 ## Reference
 Resources.qiagenbioinformatics.com. Retrieved March 21, 2023, from http://resources.qiagenbioinformatics.com/manuals/clcgenomicsworkbench/650/Gene_set_enrichment_analysis.html 
