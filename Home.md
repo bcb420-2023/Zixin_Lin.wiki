@@ -5,12 +5,12 @@ Email: phoebe.lin@mail.utoronto.ca
 1. [[Account Set Up]] <br>
 2. [[Plagiarism]] <br>
 3. [[Mock Quiz]]<br>
-4. [[Homework Assignment 1 - Docker]] <br>
+4. [[Homework Assignment - Docker]] <br>
 5. [[Assignment 1]] <br>
-6. [[Homework Assignment 2 - Annotation Sources]] <br>
-7. [[Homework Assignment 3 - G:Profiler]] <br>
+6. [[Homework Assignment - Annotation Sources]] <br>
+7. [[Homework Assignment - G:Profiler]] <br>
 8. [[Assignment 2]]<br>
-9. [[Homework Assignment 4 - GSEA]]<br>
+9. [[Homework Assignment - GSEA]]<br>
 10. [[Assignment 3]]<br>
 
 ## [[insights!]]
